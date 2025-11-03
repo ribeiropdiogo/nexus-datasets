@@ -12,6 +12,9 @@ The existing datasets are included in one of the following two categories: `synt
     - [synth-con](/synthetic/synth-con/) - Continuous data
     - [synth-het](/synthetic/synth-het/) - Heterogeneous data
 - [real-world](/real-world/)
+    - [adult](real-world/adult/) - Heterogeneous data
+    - [diabetes](real-world/diabetes/) - Heterogeneous data
+    - [gender](real-world/gender/) - Heterogeneous data
 
 ## Maintainers
 
